@@ -1,12 +1,26 @@
 {
-  "updated_at": "2026-12-08T03:11:19.005+00:00",
+  "updated_at": "2026-12-08T22:38:36.287+00:00",
   "items": [
     {
       "key": "lao_pattana",
       "name": "หวยลาว",
       "source_url": "https://www.sanook.com/news/laolotto/",
-      "fetched_at": "2026-12-08T03:08:22.226+00:00",
+      "fetched_at": "2026-12-08T22:35:39.191+00:00",
       "draws": [
+        {
+          "draw_date": "2026-12-08",
+          "full_number": "3215",
+          "top3": "215",
+          "top2": "15",
+          "bottom2": "32",
+          "pattana_numbers": [
+            "xx",
+            "xx",
+            "xx",
+            "xx",
+            "xx"
+          ]
+        },
         {
           "draw_date": "2026-12-07",
           "full_number": "5683",
@@ -34,20 +48,6 @@
             "32",
             "13"
           ]
-        },
-        {
-          "draw_date": "2026-12-03",
-          "full_number": "2972",
-          "top3": "972",
-          "top2": "72",
-          "bottom2": "29",
-          "pattana_numbers": [
-            "39",
-            "30",
-            "10",
-            "26",
-            "28"
-          ]
         }
       ]
     },
@@ -55,49 +55,49 @@
       "key": "lao_samakkee",
       "name": "ลาวสามัคคี",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาวสามัคคี/",
-      "fetched_at": "2026-12-08T03:08:49.752+00:00",
+      "fetched_at": "2026-12-08T22:36:07.351+00:00",
       "draws": []
     },
     {
       "key": "lao_vip",
       "name": "ลาว VIP",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาว-VIP/",
-      "fetched_at": "2026-12-08T03:09:13.144+00:00",
+      "fetched_at": "2026-12-08T22:36:30.581+00:00",
       "draws": []
     },
     {
       "key": "lao_star",
       "name": "ลาวสตาร์",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาวสตาร์/",
-      "fetched_at": "2026-12-08T03:09:39.698+00:00",
+      "fetched_at": "2026-12-08T22:36:55.851+00:00",
       "draws": []
     },
     {
       "key": "lao_extra",
       "name": "ลาว Extra",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาว-Extra/",
-      "fetched_at": "2026-12-08T03:10:05.592+00:00",
+      "fetched_at": "2026-12-08T22:37:18.259+00:00",
       "draws": []
     },
     {
       "key": "hanoi",
       "name": "ฮานอย",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยฮานอยปกติ/",
-      "fetched_at": "2026-12-08T03:10:29.476+00:00",
+      "fetched_at": "2026-12-08T22:37:45.949+00:00",
       "draws": []
     },
     {
       "key": "hanoi_special",
       "name": "ฮานอยพิเศษ",
       "source_url": "https://www.raakaadee.com/%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2-%E0%B8%AB%E0%B8%B8%E0%B9%89%E0%B8%99/%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%AE%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%9E%E0%B8%B4%E0%B9%80%E0%B8%A8%E0%B8%A9/",
-      "fetched_at": "2026-12-08T03:10:55.379+00:00",
+      "fetched_at": "2026-12-08T22:38:10.559+00:00",
       "draws": []
     },
     {
       "key": "hanoi_vip",
       "name": "ฮานอย VIP",
       "source_url": "https://www.raakaadee.com/%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2-%E0%B8%AB%E0%B8%B8%E0%B9%89%E0%B8%99/%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%AE%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%A2-VIP/",
-      "fetched_at": "2026-12-08T03:11:18.909+00:00",
+      "fetched_at": "2026-12-08T22:38:36.185+00:00",
       "draws": []
     }
   ]
