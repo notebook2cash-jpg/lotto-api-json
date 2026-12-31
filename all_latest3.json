@@ -1,12 +1,26 @@
 {
-  "updated_at": "2026-12-30T20:51:35.694+00:00",
+  "updated_at": "2026-12-31T19:26:38.606+00:00",
   "items": [
     {
       "key": "lao_pattana",
       "name": "หวยลาว",
       "source_url": "https://www.sanook.com/news/laolotto/",
-      "fetched_at": "2026-12-30T20:24:50.507+00:00",
+      "fetched_at": "2026-12-31T18:57:35.521+00:00",
       "draws": [
+        {
+          "draw_date": "2026-12-31",
+          "full_number": "5142",
+          "top3": "142",
+          "top2": "42",
+          "bottom2": "51",
+          "pattana_numbers": [
+            "xx",
+            "xx",
+            "xx",
+            "xx",
+            "xx"
+          ]
+        },
         {
           "draw_date": "2026-12-30",
           "full_number": "1496",
@@ -34,20 +48,6 @@
             "12",
             "14"
           ]
-        },
-        {
-          "draw_date": "2026-12-25",
-          "full_number": "4992",
-          "top3": "992",
-          "top2": "92",
-          "bottom2": "49",
-          "pattana_numbers": [
-            "39",
-            "08",
-            "38",
-            "31",
-            "45"
-          ]
         }
       ]
     },
@@ -55,7 +55,7 @@
       "key": "lao_samakkee",
       "name": "ลาวสามัคคี",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาวสามัคคี/",
-      "fetched_at": "2026-12-30T20:30:17.684+00:00",
+      "fetched_at": "2026-12-31T19:03:01.344+00:00",
       "draws": [],
       "error": "net::ERR_CONNECTION_TIMED_OUT at https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาวสามัคคี/"
     },
@@ -63,7 +63,7 @@
       "key": "lao_vip",
       "name": "ลาว VIP",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาว-VIP/",
-      "fetched_at": "2026-12-30T20:35:08.497+00:00",
+      "fetched_at": "2026-12-31T19:07:48.061+00:00",
       "draws": [],
       "error": "net::ERR_CONNECTION_TIMED_OUT at https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาว-VIP/"
     },
@@ -71,7 +71,7 @@
       "key": "lao_star",
       "name": "ลาวสตาร์",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาวสตาร์/",
-      "fetched_at": "2026-12-30T20:38:16.913+00:00",
+      "fetched_at": "2026-12-31T19:10:56.478+00:00",
       "draws": [],
       "error": "net::ERR_CONNECTION_TIMED_OUT at https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาวสตาร์/"
     },
@@ -79,7 +79,7 @@
       "key": "lao_extra",
       "name": "ลาว Extra",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาว-Extra/",
-      "fetched_at": "2026-12-30T20:42:06.288+00:00",
+      "fetched_at": "2026-12-31T19:14:45.852+00:00",
       "draws": [],
       "error": "net::ERR_CONNECTION_TIMED_OUT at https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยลาว-Extra/"
     },
@@ -87,7 +87,7 @@
       "key": "hanoi",
       "name": "ฮานอย",
       "source_url": "https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยฮานอยปกติ/",
-      "fetched_at": "2026-12-30T20:44:41.935+00:00",
+      "fetched_at": "2026-12-31T19:19:36.666+00:00",
       "draws": [],
       "error": "net::ERR_CONNECTION_TIMED_OUT at https://www.raakaadee.com/ตรวจหวย-หุ้น/หวยฮานอยปกติ/"
     },
@@ -95,7 +95,7 @@
       "key": "hanoi_special",
       "name": "ฮานอยพิเศษ",
       "source_url": "https://www.raakaadee.com/%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2-%E0%B8%AB%E0%B8%B8%E0%B9%89%E0%B8%99/%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%AE%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%9E%E0%B8%B4%E0%B9%80%E0%B8%A8%E0%B8%A9/",
-      "fetched_at": "2026-12-30T20:47:46.256+00:00",
+      "fetched_at": "2026-12-31T19:22:49.175+00:00",
       "draws": [],
       "error": "net::ERR_CONNECTION_TIMED_OUT at https://www.raakaadee.com/%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2-%E0%B8%AB%E0%B8%B8%E0%B9%89%E0%B8%99/%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%AE%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%9E%E0%B8%B4%E0%B9%80%E0%B8%A8%E0%B8%A9/"
     },
@@ -103,7 +103,7 @@
       "key": "hanoi_vip",
       "name": "ฮานอย VIP",
       "source_url": "https://www.raakaadee.com/%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2-%E0%B8%AB%E0%B8%B8%E0%B9%89%E0%B8%99/%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%AE%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%A2-VIP/",
-      "fetched_at": "2026-12-30T20:51:35.633+00:00",
+      "fetched_at": "2026-12-31T19:26:38.559+00:00",
       "draws": [],
       "error": "net::ERR_CONNECTION_TIMED_OUT at https://www.raakaadee.com/%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2-%E0%B8%AB%E0%B8%B8%E0%B9%89%E0%B8%99/%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%AE%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%A2-VIP/"
     }
